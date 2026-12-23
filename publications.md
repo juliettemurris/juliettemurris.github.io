@@ -66,7 +66,7 @@ slug: /publications
     <ul class="pub-list">
 
       <li>
-        <span class="me">Murris, J.</span>, Stolz, B., &amp; Borgwardt, K. (2026). From Persistence to Survival: Hypothesis Testing, Effect Sizes and Vectorisation for Topological Features. <i>arXiv:2606.11911</i>. <a href="https://arxiv.org/pdf/2606.11911" target="_blank">[preprint]</a>
+        <span class="me">Murris, J.</span>, Stolz, B., &amp; Borgwardt, K. (2026). From Persistence to Survival: Hypothesis Testing, Effect Sizes and Vectorisation for Topological Features. <I>40th Conference on Neural Information Processing Systems (NeurIPS 2026)</i>. <a href="https://openreview.net/pdf?id=JxamHvfzlr" target="_blank">[paper]</a>
       </li>
 
       <li>
